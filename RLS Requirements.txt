@@ -1,0 +1,27 @@
+Harbour Coffee Co. - Global Sales Model
+Row-Level Security Requirements
+=======================================
+
+Static roles
+------------
+North America       Sees North America sales only.
+Europe              Sees Europe sales only.
+Asia Pacific        Sees Asia Pacific sales only.
+
+Dynamic role
+------------
+Regional Managers   Sees only the region(s) assigned to the signed-in
+                    user in the User Security table.
+                    Users not listed in the table must see NO data.
+
+Regional manager assignments
+----------------------------
+ana@harbourcoffee.com    Europe
+ben@harbourcoffee.com    North America
+chen@harbourcoffee.com   Asia Pacific, Europe
+dave@harbourcoffee.com   (not assigned - must see nothing)
+
+Sign-off check
+--------------
+The North America, Europe and Asia Pacific totals added together
+must equal the unfiltered total, with no region missing or repeated.

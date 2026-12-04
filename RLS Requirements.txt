@@ -1,4 +1,4 @@
-Harbour Coffee Co. - Global Sales Model
+Wired Brain Coffee - Global Sales Model
 Row-Level Security Requirements
 =======================================
 
@@ -16,10 +16,10 @@ Regional Managers   Sees only the region(s) assigned to the signed-in
 
 Regional manager assignments
 ----------------------------
-ana@harbourcoffee.com    Europe
-ben@harbourcoffee.com    North America
-chen@harbourcoffee.com   Asia Pacific, Europe
-dave@harbourcoffee.com   (not assigned - must see nothing)
+ana@wiredbraincoffee.example    Europe
+ben@wiredbraincoffee.example    North America
+chen@wiredbraincoffee.example   Asia Pacific, Europe
+dave@wiredbraincoffee.example   (not assigned - must see nothing)
 
 Sign-off check
 --------------
